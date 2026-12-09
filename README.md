@@ -153,3 +153,47 @@ Below is a detailed comparison of commercial General Ledger and Chart of Account
 | **[FreshBooks](https://freshbooks.com)** | **$1B+ Valuation** ($130M+ raised, unicorn) | 🧾 Client-centric accounting and invoicing platform offering simplified double-entry CoA customization and expense categorization. | Standard & custom GL accounts, accountant access, trial balance & P&L | **$19/month** (Lite; $33 Plus; $60 Premium; frequent introductory promos) | **No permanent free tier**; **30-day free trial** with full access to double-entry accounting |
 
 | **[Numeric](https://www.numeric.io)** | **~$350M+ Est. Valuation** ($89M raised, Series B; IVP & Menlo Ventures) | ⚡ AI-powered close management, subledger automation, and modern ERP data platform unifying GL reconciliations and flux analysis. | Live CoA sync across NetSuite/Intacct/QBO/Xero, auto-reconciliation & JE automation | **$30/user/month** (Essentials close tier; Growth & Enterprise custom-quoted) | **No permanent free tier**; tailored enterprise demo and data-platform walkthrough |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Primary Stack | CoA & General Ledger Capabilities |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full open-source ERP with hierarchical Chart of Accounts, multi-company consolidation, and automated journal entries. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Tree-structured Chart of Accounts builder, multi-currency GL, cost centers, and GAAP/IFRS financial statements. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted double-entry personal and small-business finance manager with asset, expense, and revenue account hierarchies. |
+| **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** | [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | Zig | High-throughput distributed financial accounting database purpose-built for mission-critical double-entry ledgers. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Modular open-source online accounting software with customizable Chart of Accounts, invoicing, and expense tracking. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry plain-text accounting language with strict account hierarchy validation, Fava web UI, and Git-friendly ledgers. |
+| **[Ledger](https://github.com/ledger/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | C++ | Fast command-line double-entry accounting system operating on plain-text journals with flexible account tree reporting. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Cross-platform plain-text accounting tool with CLI, TUI, and web interfaces for hierarchical Charts of Accounts. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature desktop double-entry accounting software with customizable CoA templates, scheduled transactions, and SQLite/XML storage. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable open-source financial ledger API designed for fintechs, marketplaces, and multi-sided payment flows. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Chart-Of-Accounts-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Chart-Of-Accounts-Management&Date)
+
+---
+
+## 💖 Support
+
+If you find this directory helpful for evaluating **Chart of Accounts (CoA)**, **General Ledger (GL)**, or **double-entry accounting** software, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on submitting new SaaS platforms, open-source accounting engines, or pricing/valuation updates.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are compiled from public sources for informational purposes and may change over time. Always verify current terms directly with each vendor or repository.
