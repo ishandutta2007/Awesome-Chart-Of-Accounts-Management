@@ -14,7 +14,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Chart-Of-Accounts-Management?style=social)](https://github.com/ishandutta2007/Awesome-Chart-Of-Accounts-Management/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Chart-Of-Accounts-Management?style=social)](https://github.com/ishandutta2007/Awesome-Chart-Of-Accounts-Management/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Chart-Of-Accounts-Management?style=social)](https://github.com/ishandutta2007/Awesome-Chart-Of-Accounts-Management/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -157,18 +157,18 @@ Below is a detailed comparison of commercial General Ledger and Chart of Account
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
-| Repository | Stars | Primary Stack | CoA & General Ledger Capabilities |
+| Repository | GitHub_Stars | Primary Stack | CoA & General Ledger Capabilities |
 |:---|:---|:---|:---|
-| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full open-source ERP with hierarchical Chart of Accounts, multi-company consolidation, and automated journal entries. |
-| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Tree-structured Chart of Accounts builder, multi-currency GL, cost centers, and GAAP/IFRS financial statements. |
-| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted double-entry personal and small-business finance manager with asset, expense, and revenue account hierarchies. |
-| **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** | [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | Zig | High-throughput distributed financial accounting database purpose-built for mission-critical double-entry ledgers. |
-| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Modular open-source online accounting software with customizable Chart of Accounts, invoicing, and expense tracking. |
-| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry plain-text accounting language with strict account hierarchy validation, Fava web UI, and Git-friendly ledgers. |
-| **[Ledger](https://github.com/ledger/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | C++ | Fast command-line double-entry accounting system operating on plain-text journals with flexible account tree reporting. |
-| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Cross-platform plain-text accounting tool with CLI, TUI, and web interfaces for hierarchical Charts of Accounts. |
-| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature desktop double-entry accounting software with customizable CoA templates, scheduled transactions, and SQLite/XML storage. |
-| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable open-source financial ledger API designed for fintechs, marketplaces, and multi-sided payment flows. |
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full open-source ERP with hierarchical Chart of Accounts, multi-company consolidation, and automated journal entries. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Tree-structured Chart of Accounts builder, multi-currency GL, cost centers, and GAAP/IFRS financial statements. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted double-entry personal and small-business finance manager with asset, expense, and revenue account hierarchies. |
+| **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** | [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | Zig | High-throughput distributed financial accounting database purpose-built for mission-critical double-entry ledgers. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Modular open-source online accounting software with customizable Chart of Accounts, invoicing, and expense tracking. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry plain-text accounting language with strict account hierarchy validation, Fava web UI, and Git-friendly ledgers. |
+| **[Ledger](https://github.com/ledger/ledger)** | [![GitHub_Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | C++ | Fast command-line double-entry accounting system operating on plain-text journals with flexible account tree reporting. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Cross-platform plain-text accounting tool with CLI, TUI, and web interfaces for hierarchical Charts of Accounts. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature desktop double-entry accounting software with customizable CoA templates, scheduled transactions, and SQLite/XML storage. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable open-source financial ledger API designed for fintechs, marketplaces, and multi-sided payment flows. |
 
 ---
 
@@ -197,4 +197,4 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for gui
 
 ## ⚖️ Disclaimer
 
-Pricing, free tier limits, company valuations, and GitHub star counts are compiled from public sources for informational purposes and may change over time. Always verify current terms directly with each vendor or repository.
+Pricing, free tier limits, company valuations, and GitHub Stars_Counts are compiled from public sources for informational purposes and may change over time. Always verify current terms directly with each vendor or repository.
