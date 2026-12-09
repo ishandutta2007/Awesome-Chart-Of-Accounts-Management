@@ -1,79 +1,155 @@
 # Awesome-Chart-Of-Accounts-Management
 
-# Top Chart of Accounts Management Tools Ecosystem
-
-
-<div align="center">
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-[![GitHub_Stars](https://shields.io)](https://github.com)
-[![GitHub Forks](https://shields.io)](https://github.com)
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-[![License: MIT](https://shields.io)](LICENSE)
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-</div>
-
----
-
-# 🚀 Awesome Chart of Accounts Management
-
-> 🌟 A curated directory of leading enterprise General Ledger (GL) & Chart of Accounts (CoA) platforms, AI-native accounting ERPs, and open-source double-entry accounting engines, plain-text ledgers, and multi-entity consolidation tools.
-
----
-
-## 📌 Overview
-
-Every financial system of record starts with a structured **Chart of Accounts (CoA)**—the hierarchical index of Assets, Liabilities, Equity, Revenue, and Expenses that governs double-entry bookkeeping, multi-entity consolidation, GAAP/IFRS reporting, and automated tax compliance. Modern finance teams are rapidly shifting from rigid legacy account trees to **multi-dimensional GL tags**, **AI-assisted transaction categorization**, and **programmable, Git-versioned plain-text ledgers**.
-
-This repository tracks the modern Chart of Accounts & General Ledger ecosystem across two distinct layers:
-- ☁️ **SaaS / Hosted Platforms**: Enterprise ERPs, SMB cloud accounting suites, and AI-native general ledgers (e.g., NetSuite, QuickBooks Online, Sage Intacct, Xero, Zoho Books, FreshBooks, Wave, Rillet, Puzzle, Numeric).
-- 🛠️ **Open-Source GitHub Projects**: Self-hosted ERPs with full hierarchical CoA builders, high-throughput financial ledger databases, plain-text accounting engines (`Beancount`, `hledger`, `Ledger`), and programmatic GL APIs.
-
----
-
-## 📑 Table of Contents
-
-- [💡 Core Chart of Accounts & GL Concepts](#-core-chart-of-accounts--gl-concepts)
-- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-- [📈 Star History](#-star-history)
-- [💖 Support](#-support)
-- [🤝 How to Contribute](#-how-to-contribute)
-- [⚖️ Disclaimer](#️-disclaimer)
-
----
-
-## 💡 Core Chart of Accounts & GL Concepts
-
-| Concept / Standard | Full Form / Mechanism | Primary Focus |
-|:---|:---|:---|
-| **Standard Account Numbering** | `1000` Assets • `2000` Liabilities • `3000` Equity • `4000` Revenue • `5000+` Expenses | 🗂️ Hierarchical numeric taxonomy organizing balance sheet and income statement accounts for GAAP/IFRS compliance. |
-| **Dimensional GL Accounting** | Class, Department, Location, Project & Custom Tags | 🏷️ Eliminating "Chart of Accounts bloat" by slicing flat GL accounts across multi-dimensional reporting tags. |
-| **Multi-Entity & Intercompany CoA** | Consolidated Parent/Subsidiary Account Mapping & FX Elimination | 🌍 Harmonizing local statutory charts of accounts (e.g., US GAAP, IFRS, SKR03/04, Ind AS) into a unified parent ledger. |
-
----
-
-## 📊 Sector Overview & Market Dynamics
-
-> The global accounting software market is valued at approximately **$22.5 billion–$23.5 billion** in 2026 and is projected to exceed **$35.8 billion–$38.7 billion by 2031–2033** (**8.1%–8.85% CAGR**), with cloud-based solutions capturing over **68% of total market share**. Incumbents (**Intuit QuickBooks**, **Oracle NetSuite**, **Sage Intacct**, **Xero**, **Zoho**) dominate core SMB and mid-market ledgers, while AI-native GL challengers (**Rillet**, **Numeric**, **Puzzle**) and open-source double-entry stacks (**ERPNext**, **Odoo**, **Beancount**, **Firefly III**, **Formance**) empower organizations to own transparent, auditable, and programmable Charts of Accounts.
-
----
-
-## ☁️ SaaS / Hosted Platforms
-
-Below is a detailed comparison of commercial General Ledger and Chart of Accounts management platforms. Companies are **sorted by size (market cap/valuation/parent scale, descending)**:
-
-| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | CoA & Accounting Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-|:---|:---|:---|:---|:---|:---|
-| **[Oracle NetSuite](https://netsuite.com)** | **~$400B+ Parent Market Cap** (NYSE: ORCL; 43,000+ customers) | 🏛️ Full enterprise cloud ERP with global multi-book accounting, automated intercompany eliminations, and ASC 606 revenue recognition. | Multi-subsidiary CoA, custom segments, multi-currency & statutory reporting | **Quote-based** (Starts ~$999/mo base platform + ~$99–$129/user/mo + implementation) | **No permanent free tier**; tailored enterprise product tour & solution consultation |
-| **[QuickBooks Online (Intuit)](https://intuit.com)** | **~$175B+ Parent Market Cap** (NASDAQ: INTU) | 📗 Dominant SMB cloud accounting suite with industry-specific CoA templates, automated bank feeds, and Class/Location tracking. | Customizable numbered CoA, sub-accounts, audit log, 1099 & tax mapping | **$35/month** (Simple Start; $65 Essentials; $99 Plus; $235 Advanced) | **No permanent free tier**; **30-day free trial** (or 50% off for first 3 months) |
-| **[Sage Intacct](https://sage.com)** | **~$13B+ Parent Market Cap** (FTSE 100 public parent, Sage Group) | 🏢 AICPA-preferred mid-market financial management platform built around a modern multi-dimensional General Ledger. | Flexible 8-dimension GL (eliminating CoA bloat), multi-entity consolidation | **Quote-based** (Starts ~$9,000–$15,000+/yr depending on entities & modules) | **No permanent free tier**; interactive on-demand product tour & sandbox demo |
-| **[Xero](https://xero.com)** | **~$16B+ AUD Market Cap** (ASX: XRO; 4.2M+ subscribers) | 🌏 Global cloud accounting platform featuring customizable CoA templates, CSV import/export, tracking categories, and advisor tools. | Custom account codes, two-dimensional Tracking Categories, multi-currency | **$20/month** (Early plan; $47 Growing; $80 Established) | **No permanent free tier**; **30-day free trial** with full access to demo company & CoA |
-| **[Zoho Books](https://zohobooks.com)** | **~$10B+ Est. Private Scale** (Bootstrapped enterprise SaaS giant) | 📚 End-to-end cloud accounting deeply integrated with Zoho CRM/Inventory, automated GST/VAT tax mapping, and custom CoA hierarchies. | Custom account codes, parent/sub-accounts, Reporting Tags, audit trail | **$20/month** (Standard; $50 Professional; $70 Premium; billed annually) | **Permanent Free Tier**: Free forever for businesses with annual revenue under **$50K USD** (1 user + 1 accountant) |
-| **[Wave](https://waveapps.com)** | **~$405M Acquisition Scale** (Acquired by H&R Block) | 🌊 Streamlined accounting, invoicing, and receipt scanning built specifically for freelancers, sole proprietors, and micro-businesses. | Pre-built double-entry CoA with custom account creation & bank sync | **$0/month** (Starter) or **$16/month** (Pro plan with auto-bank import) | **Permanent Free Tier**: Unlimited invoicing, double-entry accounting & CoA management at **$0/mo** |
-| **[Rillet](https://www.rillet.com)** | **$1B Valuation** ($200M+ raised, Series C unicorn; ICONIQ/Sequoia/a16z) | 🤖 AI-native ERP replacing legacy GLs for high-growth tech, AI, and fintech companies with continuous close and native Stripe/Salesforce sync. | Real-time automated GL, custom dimensions, multi-entity & ASC 606 schedules | **Quote-based** (~$20,100–$34,800/yr median subscription; ~$28.3k/yr median) | **No permanent free tier**; guided demo and custom ERP migration scoping |
-| **[FreshBooks](https://freshbooks.com)** | **$1B+ Valuation** ($130M+ raised, unicorn) | 🧾 Client-centric accounting and invoicing platform offering simplified double-entry CoA customization and expense categorization. | Standard & custom GL accounts, accountant access, trial balance & P&L | **$19/month** (Lite; $33 Plus; $60 Premium; frequent introductory promos) | **No permanent free tier**; **30-day free trial** with full access to double-entry accounting |
+## Top Chart of Accounts Management Tools Ecosystem
+
+
+
+
+
+<div align="center">
+
+
+
+<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+
+[![GitHub_Stars](https://shields.io)](https://github.com)
+
+[![GitHub Forks](https://shields.io)](https://github.com)
+
+[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
+
+[![License: MIT](https://shields.io)](LICENSE)
+
+<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+
+
+
+</div>
+
+
+
+---
+
+
+
+# 🚀 Awesome Chart of Accounts Management
+
+
+
+> 🌟 A curated directory of leading enterprise General Ledger (GL) & Chart of Accounts (CoA) platforms, AI-native accounting ERPs, and open-source double-entry accounting engines, plain-text ledgers, and multi-entity consolidation tools.
+
+
+
+---
+
+
+
+## 📌 Overview
+
+
+
+Every financial system of record starts with a structured **Chart of Accounts (CoA)**—the hierarchical index of Assets, Liabilities, Equity, Revenue, and Expenses that governs double-entry bookkeeping, multi-entity consolidation, GAAP/IFRS reporting, and automated tax compliance. Modern finance teams are rapidly shifting from rigid legacy account trees to **multi-dimensional GL tags**, **AI-assisted transaction categorization**, and **programmable, Git-versioned plain-text ledgers**.
+
+
+
+This repository tracks the modern Chart of Accounts & General Ledger ecosystem across two distinct layers:
+
+- ☁️ **SaaS / Hosted Platforms**: Enterprise ERPs, SMB cloud accounting suites, and AI-native general ledgers (e.g., NetSuite, QuickBooks Online, Sage Intacct, Xero, Zoho Books, FreshBooks, Wave, Rillet, Puzzle, Numeric).
+
+- 🛠️ **Open-Source GitHub Projects**: Self-hosted ERPs with full hierarchical CoA builders, high-throughput financial ledger databases, plain-text accounting engines (`Beancount`, `hledger`, `Ledger`), and programmatic GL APIs.
+
+
+
+---
+
+
+
+## 📑 Table of Contents
+
+
+
+- [💡 Core Chart of Accounts & GL Concepts](#-core-chart-of-accounts--gl-concepts)
+
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+
+  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
+
+- [📈 Star History](#-star-history)
+
+- [💖 Support](#-support)
+
+- [🤝 How to Contribute](#-how-to-contribute)
+
+- [⚖️ Disclaimer](#️-disclaimer)
+
+
+
+---
+
+
+
+## 💡 Core Chart of Accounts & GL Concepts
+
+
+
+| Concept / Standard | Full Form / Mechanism | Primary Focus |
+
+|:---|:---|:---|
+
+| **Standard Account Numbering** | `1000` Assets • `2000` Liabilities • `3000` Equity • `4000` Revenue • `5000+` Expenses | 🗂️ Hierarchical numeric taxonomy organizing balance sheet and income statement accounts for GAAP/IFRS compliance. |
+
+| **Dimensional GL Accounting** | Class, Department, Location, Project & Custom Tags | 🏷️ Eliminating "Chart of Accounts bloat" by slicing flat GL accounts across multi-dimensional reporting tags. |
+
+| **Multi-Entity & Intercompany CoA** | Consolidated Parent/Subsidiary Account Mapping & FX Elimination | 🌍 Harmonizing local statutory charts of accounts (e.g., US GAAP, IFRS, SKR03/04, Ind AS) into a unified parent ledger. |
+
+
+
+---
+
+
+
+## 📊 Sector Overview & Market Dynamics
+
+
+
+> The global accounting software market is valued at approximately **$22.5 billion–$23.5 billion** in 2026 and is projected to exceed **$35.8 billion–$38.7 billion by 2031–2033** (**8.1%–8.85% CAGR**), with cloud-based solutions capturing over **68% of total market share**. Incumbents (**Intuit QuickBooks**, **Oracle NetSuite**, **Sage Intacct**, **Xero**, **Zoho**) dominate core SMB and mid-market ledgers, while AI-native GL challengers (**Rillet**, **Numeric**, **Puzzle**) and open-source double-entry stacks (**ERPNext**, **Odoo**, **Beancount**, **Firefly III**, **Formance**) empower organizations to own transparent, auditable, and programmable Charts of Accounts.
+
+
+
+---
+
+
+
+## ☁️ SaaS / Hosted Platforms
+
+
+
+Below is a detailed comparison of commercial General Ledger and Chart of Accounts management platforms. Companies are **sorted by size (market cap/valuation/parent scale, descending)**:
+
+
+
+| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | CoA & Accounting Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
+
+|:---|:---|:---|:---|:---|:---|
+
+| **[Oracle NetSuite](https://netsuite.com)** | **~$400B+ Parent Market Cap** (NYSE: ORCL; 43,000+ customers) | 🏛️ Full enterprise cloud ERP with global multi-book accounting, automated intercompany eliminations, and ASC 606 revenue recognition. | Multi-subsidiary CoA, custom segments, multi-currency & statutory reporting | **Quote-based** (Starts ~$999/mo base platform + ~$99–$129/user/mo + implementation) | **No permanent free tier**; tailored enterprise product tour & solution consultation |
+
+| **[QuickBooks Online (Intuit)](https://intuit.com)** | **~$175B+ Parent Market Cap** (NASDAQ: INTU) | 📗 Dominant SMB cloud accounting suite with industry-specific CoA templates, automated bank feeds, and Class/Location tracking. | Customizable numbered CoA, sub-accounts, audit log, 1099 & tax mapping | **$35/month** (Simple Start; $65 Essentials; $99 Plus; $235 Advanced) | **No permanent free tier**; **30-day free trial** (or 50% off for first 3 months) |
+
+| **[Sage Intacct](https://sage.com)** | **~$13B+ Parent Market Cap** (FTSE 100 public parent, Sage Group) | 🏢 AICPA-preferred mid-market financial management platform built around a modern multi-dimensional General Ledger. | Flexible 8-dimension GL (eliminating CoA bloat), multi-entity consolidation | **Quote-based** (Starts ~$9,000–$15,000+/yr depending on entities & modules) | **No permanent free tier**; interactive on-demand product tour & sandbox demo |
+
+| **[Xero](https://xero.com)** | **~$16B+ AUD Market Cap** (ASX: XRO; 4.2M+ subscribers) | 🌏 Global cloud accounting platform featuring customizable CoA templates, CSV import/export, tracking categories, and advisor tools. | Custom account codes, two-dimensional Tracking Categories, multi-currency | **$20/month** (Early plan; $47 Growing; $80 Established) | **No permanent free tier**; **30-day free trial** with full access to demo company & CoA |
+
+| **[Zoho Books](https://zohobooks.com)** | **~$10B+ Est. Private Scale** (Bootstrapped enterprise SaaS giant) | 📚 End-to-end cloud accounting deeply integrated with Zoho CRM/Inventory, automated GST/VAT tax mapping, and custom CoA hierarchies. | Custom account codes, parent/sub-accounts, Reporting Tags, audit trail | **$20/month** (Standard; $50 Professional; $70 Premium; billed annually) | **Permanent Free Tier**: Free forever for businesses with annual revenue under **$50K USD** (1 user + 1 accountant) |
+
+| **[Wave](https://waveapps.com)** | **~$405M Acquisition Scale** (Acquired by H&R Block) | 🌊 Streamlined accounting, invoicing, and receipt scanning built specifically for freelancers, sole proprietors, and micro-businesses. | Pre-built double-entry CoA with custom account creation & bank sync | **$0/month** (Starter) or **$16/month** (Pro plan with auto-bank import) | **Permanent Free Tier**: Unlimited invoicing, double-entry accounting & CoA management at **$0/mo** |
+
+| **[Rillet](https://www.rillet.com)** | **$1B Valuation** ($200M+ raised, Series C unicorn; ICONIQ/Sequoia/a16z) | 🤖 AI-native ERP replacing legacy GLs for high-growth tech, AI, and fintech companies with continuous close and native Stripe/Salesforce sync. | Real-time automated GL, custom dimensions, multi-entity & ASC 606 schedules | **Quote-based** (~$20,100–$34,800/yr median subscription; ~$28.3k/yr median) | **No permanent free tier**; guided demo and custom ERP migration scoping |
+
+| **[FreshBooks](https://freshbooks.com)** | **$1B+ Valuation** ($130M+ raised, unicorn) | 🧾 Client-centric accounting and invoicing platform offering simplified double-entry CoA customization and expense categorization. | Standard & custom GL accounts, accountant access, trial balance & P&L | **$19/month** (Lite; $33 Plus; $60 Premium; frequent introductory promos) | **No permanent free tier**; **30-day free trial** with full access to double-entry accounting |
+
 | **[Numeric](https://www.numeric.io)** | **~$350M+ Est. Valuation** ($89M raised, Series B; IVP & Menlo Ventures) | ⚡ AI-powered close management, subledger automation, and modern ERP data platform unifying GL reconciliations and flux analysis. | Live CoA sync across NetSuite/Intacct/QBO/Xero, auto-reconciliation & JE automation | **$30/user/month** (Essentials close tier; Growth & Enterprise custom-quoted) | **No permanent free tier**; tailored enterprise demo and data-platform walkthrough |
