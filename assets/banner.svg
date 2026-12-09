@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (kept behind text) -->
+  <circle cx="220" cy="150" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;180;150" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Ledger Nodes (top/bottom edges, never overlapping center text) -->
+  <g stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5" fill="none">
+    <line x1="80" y1="45" x2="260" y2="45"/>
+    <line x1="940" y1="255" x2="1120" y2="255"/>
+  </g>
+  <circle cx="80" cy="45" r="4" fill="#38bdf8" opacity="0.7">
+    <animate attributeName="cx" values="80;260;80" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1120" cy="255" r="4" fill="#34d399" opacity="0.7">
+    <animate attributeName="cx" values="1120;940;1120" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Chart of Accounts Management
+    </text>
+    <text x="600" y="178" font-size="18" font-weight="400" fill="#cbd5e1">
+      Enterprise General Ledgers • AI-Native ERPs • Open-Source Double-Entry Accounting
+    </text>
+    <g transform="translate(600, 222)">
+      <rect x="-155" y="-16" width="95" height="26" rx="13" fill="#1e293b" stroke="#6366f1" stroke-width="1"/>
+      <text x="-107.5" y="2" font-size="12" font-weight="600" fill="#a5b4fc">CoA &amp; GL</text>
+
+      <rect x="-47" y="-16" width="95" height="26" rx="13" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+      <text x="0.5" y="2" font-size="12" font-weight="600" fill="#6ee7b7">SaaS &amp; ERP</text>
+
+      <rect x="60" y="-16" width="95" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="107.5" y="2" font-size="12" font-weight="600" fill="#7dd3fc">Open Source</text>
+    </g>
+  </g>
+</svg>

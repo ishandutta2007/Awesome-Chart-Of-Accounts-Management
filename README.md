@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Chart of Accounts Management Banner" width="100%" />
+</p>
+
 # Awesome-Chart-Of-Accounts-Management
 
 ## Top Chart of Accounts Management Tools Ecosystem
@@ -8,21 +12,13 @@
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Chart-Of-Accounts-Management?style=social)](https://github.com/ishandutta2007/Awesome-Chart-Of-Accounts-Management/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Chart-Of-Accounts-Management?style=social)](https://github.com/ishandutta2007/Awesome-Chart-Of-Accounts-Management/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -178,13 +174,18 @@ Below is a detailed comparison of commercial General Ledger and Chart of Account
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Chart-Of-Accounts-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Chart-Of-Accounts-Management&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Chart-Of-Accounts-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Chart-Of-Accounts-Management&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this directory helpful for evaluating **Chart of Accounts (CoA)**, **General Ledger (GL)**, or **double-entry accounting** software, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Chart of Accounts Management**! 🙏 If you find this directory helpful, please consider:
+
+- ⭐ **Starring** this repository on GitHub
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your finance, accounting, or engineering team
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
